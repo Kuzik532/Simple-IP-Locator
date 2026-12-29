@@ -14,7 +14,7 @@ def lookup_ip(ip):
         print("\nResult:")
         print(f"  IP-Address: {data['query']}")
         print(f"  Continent:  {data.get('continent', '–')}")
-        print(f"  Land:       {data.get('country', '–')}")
+        print(f"  Country:    {data.get('country', '–')}")
         print(f"  Region:     {data.get('regionName', '–')}")
         print(f"  City:       {data.get('city', '–')}")
         print(f"  Lat:        {data.get('lat', '-')}")
